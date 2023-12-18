@@ -29,8 +29,7 @@ Antes de instalar la API en tu sistema macOS, asegúrate de cumplir con los sigu
 - **Configuración de Red:**
   - Verifica que los puertos necesarios (por ejemplo, el puerto 80) estén disponibles y no bloqueados por firewalls.
 
-## Pasos de Instalación
+2. Instala las dependencias necesarias usando Homebrew:
 
-1. Abre la Terminal.
-
-2. Instala las
+   ```bash
+   brew install [nombre_de_la_dependencia]
