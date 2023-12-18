@@ -22,8 +22,8 @@ Spotify es una plataforma de música en streaming líder en la industria, que of
    - Uso de las funciones de radio y descubrimiento de música.
 
 3. **Spotify for Developers**
-   - Información sobre la [API de Spotify](#).
-   - Ejemplos de cómo [integrar Spotify en aplicaciones externas](#).
+   - Información sobre la [API de Spotify](https://github.com/xuquermrtinez05/SpotiInfo/wiki/Api-spotify).
+   
 
 4. **Consejos y Trucos**
    - Atajos de teclado.
@@ -31,10 +31,10 @@ Spotify es una plataforma de música en streaming líder en la industria, que of
 
 5. **Solución de Problemas**
    - Resolución de problemas comunes.
-   - Enlaces a recursos de soporte de [Spotify](#).
+   - Enlaces a recursos de soporte de [Spotify](https://support.spotify.com/es/).
 
 6. **Recursos Adicionales**
-   - [Documentación oficial de Spotify](#).
+   - [Documentación oficial de Spotify](https://developer.spotify.com/documentation/web-api).
    - Blogs y artículos relevantes sobre Spotify.
    - Comunidades en línea relacionadas con Spotify.
 
@@ -44,7 +44,7 @@ Esta documentación se distribuye bajo la licencia [mrtinez05](https://github.co
 
 ## Contribuidores
 
-Agradecemos a todas las personas que han contribuido a mejorar esta documentación. [Lista de Contribuidores](#).
+Agradecemos a todas las personas que han contribuido a mejorar esta documentación. [Lista de Contribuidores (https://github.com/xuquermrtinez05/SpotiInfo/wiki/Contribuidores).
 
 ## Cómo Contribuir
 
