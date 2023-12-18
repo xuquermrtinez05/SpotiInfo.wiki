@@ -1,5 +1,5 @@
 # Wiki de Spotify en GitHub
-[imagen](https://images.ecestaticos.com/4Oo8192nHCTc22pAXUF42nGtrpo=/3x121:2268x1393/996x560/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F27b%2Fbfc%2F95b%2F27bbfc95b6cb0afc56c92b905c7e6fbf.jpg)
+![imagen](https://images.ecestaticos.com/4Oo8192nHCTc22pAXUF42nGtrpo=/3x121:2268x1393/996x560/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F27b%2Fbfc%2F95b%2F27bbfc95b6cb0afc56c92b905c7e6fbf.jpg)
 ## Introducción
 
 Spotify es una plataforma de música en streaming líder en la industria, que ofrece una amplia variedad de canciones, listas de reproducción y funciones interactivas. Esta wiki proporciona información detallada sobre el uso de Spotify y cómo aprovechar al máximo sus características.
