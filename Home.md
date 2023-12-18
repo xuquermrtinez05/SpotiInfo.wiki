@@ -40,7 +40,7 @@ Spotify es una plataforma de música en streaming líder en la industria, que of
 
 ## Licencia
 
-Esta documentación se distribuye bajo la licencia [[mrtinez05](https://github.com/xuquermrtinez05/SpotiInfo/wiki/Licencia)](#), asegúrate de revisar los detalles.
+Esta documentación se distribuye bajo la licencia [mrtinez05](https://github.com/xuquermrtinez05/SpotiInfo/wiki/Licencia), asegúrate de revisar los detalles.
 
 ## Contribuidores
 
