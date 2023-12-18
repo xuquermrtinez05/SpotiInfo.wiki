@@ -8,11 +8,11 @@ Spotify es una plataforma de música en streaming líder en la industria, que of
 
 1. **Instalación y Configuración**
    - Cómo descargar e instalar la aplicación de Spotify en diferentes plataformas:
-     - [Windows](#)
-     - [macOS](#)
-     - [Linux](#)
-     - [iOS](#)
-     - [Android](#)
+     - [Windows](https://github.com/xuquermrtinez05/SpotiInfo/wiki/Windows)
+     - [macOS](https://github.com/xuquermrtinez05/SpotiInfo/wiki/macOS)
+     - [Linux](https://github.com/xuquermrtinez05/SpotiInfo/wiki/Linux)
+     - [iOS](https://github.com/xuquermrtinez05/SpotiInfo/wiki/iOS)
+     - [Android](https://github.com/xuquermrtinez05/SpotiInfo/wiki/Android)
    - Configuración de la cuenta y preferencias.
 
 2. **Funcionalidades Principales**
